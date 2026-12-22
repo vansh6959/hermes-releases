@@ -22,4 +22,6 @@ Playing music needs Spotify Premium. Without it you can still browse, search, li
 
 Windows may warn about an unrecognised app the first time: choose **More info**, then **Run anyway**.
 
+From version 0.3.0 Hermes is all rights reserved: you may download it and use it personally, but not copy, change or share it. See [LICENSE](LICENSE). Versions up to 0.2.2 were released under the MIT License.
+
 Hermes is not made or endorsed by Spotify. Third-party credits are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
