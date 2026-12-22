@@ -6,15 +6,17 @@ A Spotify player for Windows. This page is only for downloads; the source code i
 
 ## Set up
 
-1. Download the zip and extract the whole folder.
-2. Create your own app at the [Spotify developer dashboard](https://developer.spotify.com/dashboard) and add this redirect URI exactly:
+1. Create your own app at the [Spotify developer dashboard](https://developer.spotify.com/dashboard) and add this redirect URI exactly:
 
    ```
    http://127.0.0.1:47100/api/auth/spotify/callback
    ```
 
-3. Rename `hermes.env.example` to `hermes.env`, keep it next to `Hermes.exe`, and fill in your `SPOTIFY_CLIENT_ID` and `SPOTIFY_CLIENT_SECRET`.
-4. Run `Hermes.exe` and connect Spotify.
+2. Download the `Hermes-Setup` file from the [latest release](https://github.com/vansh6959/hermes-releases/releases/latest) and run it. It does not need administrator rights.
+3. Paste your app's client ID and client secret when the setup asks. To change them later, edit `%APPDATA%\Hermes\hermes.env` and restart Hermes.
+4. Open Hermes and connect Spotify.
+
+To update, run a newer setup. Your keys, playlists and listening time are kept, also when you uninstall.
 
 Playing music needs Spotify Premium. Without it you can still browse, search, like songs and build playlists.
 
