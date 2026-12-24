@@ -16,7 +16,7 @@ A Spotify player for Windows. This page is only for downloads; the source code i
 3. Paste your app's client ID and client secret when the setup asks. To change them later, edit `%APPDATA%\Hermes\hermes.env` and restart Hermes.
 4. Open Hermes and connect Spotify.
 
-To update, run a newer setup. Your keys, playlists and listening time are kept, also when you uninstall.
+From version 0.4.0 Hermes tells you about new versions and installs them when you restart it. From an older version, run the newest setup once. Your keys, playlists and listening time are kept, also when you uninstall.
 
 Playing music needs Spotify Premium. Without it you can still browse, search, like songs and build playlists.
 
